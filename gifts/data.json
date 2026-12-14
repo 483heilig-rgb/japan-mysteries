@@ -1,0 +1,306 @@
+{
+  "title": "Подарки для поездки в Китай",
+  "updated": "14 декабря 2026",
+  "updatedISO": "2026-12-14",
+  "budget": 6000,
+  "trip": "18–22 января 2027 · предварительно",
+  "products": [
+    {
+      "id": "birch",
+      "company": "myrussianbox",
+      "name": "«Русская берёза»",
+      "price": 6750,
+      "description": "Два берестяных бурака с иван-чаем по 40 г. Дизайнерская коробка на магните.",
+      "url": "https://myrussianbox.ru/russianbirch",
+      "image": "mrb-birch-2.webp",
+      "kind": "Готовый набор"
+    },
+    {
+      "id": "tea",
+      "company": "gzhel",
+      "name": "Чайная пара «Голубая рапсодия»",
+      "price": 3270,
+      "description": "Фарфор, ручная роспись Ирины Антроповой. Чашка 280 мл с блюдцем.",
+      "url": "https://farfor-gzhel.ru/internetmagazin/chaynye-pary/31879/",
+      "image": null,
+      "kind": "Фарфор"
+    },
+    {
+      "id": "fantasy",
+      "company": "gzhel",
+      "name": "Ёлочный шар «Фэнтази»",
+      "price": 2810,
+      "description": "Фарфоровая игрушка с ручной росписью.",
+      "url": "https://farfor-gzhel.ru/internetmagazin/yelochnye-igrushki/21608/",
+      "image": "gzhel-fantasy-document.webp",
+      "kind": "Ёлочная игрушка"
+    },
+    {
+      "id": "landscape",
+      "company": "gzhel",
+      "name": "Ёлочный шар с пейзажем",
+      "price": 2210,
+      "description": "Фарфоровая игрушка с зимним пейзажем, ручная роспись.",
+      "url": "https://farfor-gzhel.ru/internetmagazin/yelochnye-igrushki/21234/",
+      "image": "gzhel-landscape-document.webp",
+      "kind": "Ёлочная игрушка"
+    },
+    {
+      "id": "kumgan",
+      "company": "gzhel",
+      "name": "Ёлочная игрушка «Кумган»",
+      "price": 1010,
+      "description": "Миниатюрный фарфоровый кувшин, ручная роспись. Высота 8 см.",
+      "url": "https://farfor-gzhel.ru/internetmagazin/yelochnye-igrushki/32330/",
+      "image": "gzhel-kumgan-document.webp",
+      "kind": "Ёлочная игрушка"
+    },
+    {
+      "id": "box",
+      "company": "boxgifts",
+      "name": "«Подарок в русском стиле Гжель»",
+      "price": 4140,
+      "description": "Чайная пара в стиле Гжель, чай и варенье из сосновых шишек. Коробка, наполнитель и мини-открытка включены.",
+      "url": "https://box-gifts.ru/product/podarok-v-russkom-stile-gjel",
+      "image": "boxgifts-1.webp",
+      "kind": "Готовый набор"
+    },
+    {
+      "id": "book",
+      "company": "confael",
+      "name": "«Собор Василия Блаженного»",
+      "price": 1675,
+      "description": "Конфеты «Ассорти» в подарочной коробке в форме книги.",
+      "url": "https://confaelshop.ru/catalog/sobor-vasiliya-blazhennogo-kniga-s-konfetami-tipa-assorti-/",
+      "image": "confael-book-1.webp",
+      "kind": "Сладости"
+    },
+    {
+      "id": "tree",
+      "company": "confael",
+      "name": "Сладости в коробке-ёлочке",
+      "price": 1970,
+      "description": "Черничный мармелад в шоколаде, конфеты «Ассорти» и мармелад со вкусом сливочной намелаки.",
+      "url": "https://confaelshop.ru/catalog/podarochnyy-nabor-chernichnyy-marmelad-v-shokolade-konfety-tipa-assorti-i-marmelad-so-vkusom-slivoch/",
+      "image": "confael-tree-1.webp",
+      "kind": "Сладости"
+    },
+    {
+      "id": "zhostovo-ball",
+      "company": "zhostovo",
+      "name": "Шар с жостовской росписью",
+      "price": 2800,
+      "description": "Стеклянный шар диаметром 8 см, ручная роспись. Картонная коробочка включена.",
+      "url": "https://zhostovo-shop.ru/product/yolochnyy-shar-d-80mm-s-ruchnoy-rospisyu",
+      "image": "zhostovo-1.webp",
+      "kind": "Ёлочная игрушка"
+    }
+  ],
+  "companies": [
+    {
+      "id": "myrussianbox",
+      "name": "MyRussianBox",
+      "site": "https://myrussianbox.ru/",
+      "label": "Ремёсла + гастрономия",
+      "summary": "Готовые подарки с русским колоритом. Можно обсудить изменение состава под бюджет.",
+      "priceLabel": "6 750 ₽",
+      "priceNote": "за выбранный набор",
+      "budgetNote": "На 750 ₽ выше ориентира",
+      "gallery": [
+        {
+          "image": "mrb-birch-2.webp",
+          "product": "birch",
+          "caption": "Набор «Русская берёза» · внутри коробки",
+          "original": "https://static.tildacdn.com/stor3063-6134-4633-a566-623836633362/5c87530ac73ee3506ce4303303580ab5.jpg"
+        },
+        {
+          "image": "mrb-birch-4.webp",
+          "product": "birch",
+          "caption": "Берестяные бураки с иван-чаем",
+          "original": "https://static.tildacdn.com/stor3534-3262-4131-b864-613561616166/3282452120f834786499a71281016f51.jpg"
+        },
+        {
+          "image": "mrb-birch-1.webp",
+          "product": "birch",
+          "caption": "Дизайнерская подарочная коробка",
+          "original": "https://static.tildacdn.com/stor6533-3535-4463-b031-313262666466/d221c6aafcff27e440e5d05d807f4857.jpg"
+        }
+      ],
+      "packaging": "В набор входит коробка на магните с ложементом, 15,5 × 23,3 × 11 см.",
+      "branding": "Логотип на коробках и вкладышах. На сайте указаны разные минимумы: от 10 и от 20 наборов. Для тиража меньше 10 возможность нужно подтвердить.",
+      "fit": "Обсудить другой состав до 6 000 ₽: у компании есть деревянные шары ручной росписи и сладости. Стоимость такого варианта пока не известна.",
+      "note": "Наличие нужного количества и готовность к поездке требуют подтверждения.",
+      "extraLinks": []
+    },
+    {
+      "id": "gzhel",
+      "name": "Гжельский фарфоровый завод",
+      "site": "https://farfor-gzhel.ru/",
+      "label": "Фарфор · ручная роспись",
+      "summary": "Авторская чайная пара и миниатюрные ёлочные игрушки. Изделия можно сочетать между собой и со сладостями.",
+      "priceLabel": "1 010–3 270 ₽",
+      "priceNote": "за изделие из подборки",
+      "budgetNote": "Можно собрать свой набор",
+      "gallery": [
+        {
+          "image": "gzhel-fantasy-document.webp",
+          "product": "fantasy",
+          "caption": "Ёлочный шар «Фэнтази» · 2 810 ₽",
+          "documentImage": true,
+          "originalPage": "https://farfor-gzhel.ru/internetmagazin/yelochnye-igrushki/21608/"
+        },
+        {
+          "image": "gzhel-landscape-document.webp",
+          "product": "landscape",
+          "caption": "Ёлочный шар с пейзажем · 2 210 ₽",
+          "documentImage": true,
+          "originalPage": "https://farfor-gzhel.ru/internetmagazin/yelochnye-igrushki/21234/"
+        },
+        {
+          "image": "gzhel-kumgan-document.webp",
+          "product": "kumgan",
+          "caption": "Ёлочная игрушка «Кумган» · 1 010 ₽",
+          "documentImage": true,
+          "originalPage": "https://farfor-gzhel.ru/internetmagazin/yelochnye-igrushki/32330/"
+        }
+      ],
+      "packaging": "У чайной пары указана коробка 23,8 × 23,8 × 18 см с защитной плёнкой; у кумгана — коробка 11 × 11 × 11 см. Подарочное оформление сборного комплекта уточнить.",
+      "branding": "Возможность и стоимость нанесения только на упаковку для нашего тиража не подтверждены.",
+      "fit": "Фарфор хрупкий: понадобится защита при перевозке. Игрушки компактнее чайной пары.",
+      "note": "АО «Гжельский фарфоровый завод» — производитель с сайта farfor-gzhel.ru.",
+      "extraLinks": [
+        {
+          "name": "Все новогодние изделия",
+          "url": "https://farfor-gzhel.ru/internetmagazin/novyy_god_2027/"
+        }
+      ]
+    },
+    {
+      "id": "boxgifts",
+      "name": "BoxGifts",
+      "site": "https://box-gifts.ru/",
+      "label": "Готовый комплект",
+      "summary": "Вариант для чаепития, который уже собран и упакован: посуда, чай и варенье.",
+      "priceLabel": "4 140 ₽",
+      "priceNote": "за готовый набор",
+      "budgetNote": "Остаётся 1 860 ₽ до ориентира",
+      "gallery": [
+        {
+          "image": "boxgifts-1.webp",
+          "product": "box",
+          "caption": "Набор в русском стиле · состав",
+          "original": "https://box-gifts.ru/data/product/new-year/naborgzelskruzkoy.jpg"
+        },
+        {
+          "image": "boxgifts-2.webp",
+          "product": "box",
+          "caption": "Подарочная коробка с лентой",
+          "original": "https://box-gifts.ru/data/product/new-year/dopnaborgzelskruzkoy.jpg"
+        }
+      ],
+      "packaging": "Плотная подарочная коробка 23 × 20 × 10 см, декоративный наполнитель и мини-открытка включены в состав.",
+      "branding": "На сайте есть направление подарков с логотипом. Возможность для тиража меньше 10, цену и сроки нужно согласовать.",
+      "fit": "Посуда заявлена как «в стиле Гжель»; производитель фарфора и ручная роспись в карточке не указаны.",
+      "note": "Это поставщик готового набора. Наличие и срок комплектации согласовать перед заказом.",
+      "extraLinks": []
+    },
+    {
+      "id": "confael",
+      "name": "Конфаэль",
+      "site": "https://confaelshop.ru/",
+      "label": "Сладкое дополнение",
+      "summary": "Конфеты в коробке-книге с московским сюжетом или новогодний набор в коробке-ёлочке.",
+      "priceLabel": "1 675–1 970 ₽",
+      "priceNote": "за выбранную коробку сладостей",
+      "budgetNote": "Можно добавить к росписи",
+      "gallery": [
+        {
+          "image": "confael-book-1.webp",
+          "product": "book",
+          "caption": "«Собор Василия Блаженного» · 1 675 ₽",
+          "original": "https://confaelshop.ru/upload/iblock/a93/8rfrtqtmv5bipxopccfhz7e250hzenfn.jpg"
+        },
+        {
+          "image": "confael-book-2.webp",
+          "product": "book",
+          "caption": "Коробка-книга и конфеты крупнее",
+          "original": "https://confaelshop.ru/upload/iblock/2f7/91kztc4ik2issdwrxil7kwfzivmp5wuh.jpg"
+        },
+        {
+          "image": "confael-tree-1.webp",
+          "product": "tree",
+          "caption": "Сладости в коробке-ёлочке · 1 970 ₽",
+          "original": "https://confaelshop.ru/upload/iblock/14f/9ihq2fu3cx8hz1fu2y2rz3ruv9di98vn.jpg"
+        }
+      ],
+      "packaging": "Обе позиции уже в подарочной упаковке. Коробка-книга — упаковка с конфетами, а не печатное издание.",
+      "branding": "У фабрики есть корпоративное брендирование. Возможность логотипа на выбранной упаковке, минимальный тираж и доплату нужно уточнить.",
+      "fit": "Сладости можно добавить к фарфору или расписному шару; общую коробку для такого комплекта считаем отдельно.",
+      "note": "Точный состав и срок годности проверить при заказе.",
+      "extraLinks": [
+        {
+          "name": "Корпоративные подарки",
+          "url": "https://www.confael.ru/"
+        }
+      ]
+    },
+    {
+      "id": "zhostovo",
+      "name": "Жостовская фабрика декоративной росписи",
+      "site": "https://zhostovo-shop.ru/",
+      "label": "Стекло · ручная роспись",
+      "summary": "Компактный шар с цветочной жостовской росписью. Подходит как основной предмет в наборе со сладостями.",
+      "priceLabel": "2 800 ₽",
+      "priceNote": "за один шар",
+      "budgetNote": "Шар весит 30 г",
+      "gallery": [
+        {
+          "image": "zhostovo-1.webp",
+          "product": "zhostovo-ball",
+          "caption": "Стеклянный шар с ручной росписью · 2 800 ₽",
+          "original": "https://cdn.insales-shop.ru/images/products/1/5945/3474642745/1.jpg"
+        },
+        {
+          "image": "zhostovo-2.webp",
+          "product": "zhostovo-ball",
+          "caption": "Шар в коробочке фабрики",
+          "original": "https://cdn.insales-shop.ru/images/products/1/5977/3474642777/1-1.jpg"
+        }
+      ],
+      "packaging": "В комплекте картонная коробочка 9 × 9 × 10,5 см и фирменный пакет.",
+      "branding": "У фабрики есть корпоративное направление с нанесением логотипа; условия для выбранного шара и малого тиража уточнить.",
+      "fit": "Кроме шаров есть кружки, термосы, блокноты, обложки, платки и шоперы в жостовской тематике. Стеклянный шар потребует бережной перевозки.",
+      "note": "Вес 30 г указан для самого шара, без упаковки.",
+      "extraLinks": []
+    }
+  ],
+  "presets": [
+    {
+      "id": "tea-sweets",
+      "name": "Чаепитие + сладости",
+      "items": {
+        "tea": 1,
+        "book": 1
+      },
+      "description": "Чайная пара «Голубая рапсодия» + конфеты «Собор Василия Блаженного»"
+    },
+    {
+      "id": "zhostovo-sweets",
+      "name": "Жостово + сладости",
+      "items": {
+        "zhostovo-ball": 1,
+        "book": 1
+      },
+      "description": "Расписной шар + конфеты «Собор Василия Блаженного»"
+    },
+    {
+      "id": "two-balls",
+      "name": "Два гжельских шара",
+      "items": {
+        "fantasy": 1,
+        "landscape": 1
+      },
+      "description": "Шар «Фэнтази» + шар с пейзажем"
+    }
+  ]
+}
