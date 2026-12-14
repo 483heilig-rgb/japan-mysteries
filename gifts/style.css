@@ -6,3 +6,6 @@
 @media(max-width:360px){.wrap{padding:0 12px}.manufacturer{padding:14px}.basket-item{grid-template-columns:minmax(0,1fr) 80px 55px 14px;gap:5px}.quantity{width:80px}.quantity input{width:30px}.quantity button{width:24px}.hero h1{font-size:29px}.product-text p{font-size:10px}.extra-costs label{grid-template-columns:1fr 110px}.product-actions{max-width:88px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{body{background:white;font-size:11px}.wrap{max-width:none;padding:0}.topbar,.jumpnav,.thumbnails,.gallery-arrow,.zoom-label,.add-button,.calculator,.preset button,.back-top{display:none!important}.hero{padding:0 0 20px}.hero h1{font-size:28px}.manufacturer{break-inside:avoid;display:grid;grid-template-columns:1fr 1.5fr;gap:20px;padding:16px;margin-bottom:15px;box-shadow:none}.company-main h3{font-size:20px}.gallery{position:static}.photo-frame{max-height:240px}.main-photo{max-height:240px}.company-detail{display:block}.company-detail>dl{display:block}.footer{padding-top:15px}.assembly{break-inside:avoid;margin:20px 0}.presets{display:grid;grid-template-columns:repeat(3,1fr)}.preset{display:block}.section-heading h2{font-size:21px}}
+
+/* Leave room for the full silhouette in the three document photographs. */
+#gzhel .photo-frame{aspect-ratio:.9}
